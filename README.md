@@ -38,5 +38,3 @@ Objective:
 ## Conclusion
 Both SARIMAX and Prophet performed strongly for electricity usage prediction when external drivers were included. Across experiments documented in the notebook, SARIMAX generally provided the best overall fit and diagnostics, especially in the final monthly modeling stage.
 
-## Course Context
-This work was completed as part of the final course evaluation.
