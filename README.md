@@ -22,7 +22,7 @@ Objective:
 - Prophet with exogenous regressors
 - Train/test split evaluation
 
-## Final Results (from notebook)
+## Final Results
 - Prophet (improved daily model):
   - MAE: **297.52**
   - RMSE: **563.19**
